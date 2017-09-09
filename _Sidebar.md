@@ -1,0 +1,1 @@
+ [[[https://pypi.org/static/images/logo-small.6eef541e.svg|alt="PyPi"|height=210px|width=210px]]](https://pypi.org/)
